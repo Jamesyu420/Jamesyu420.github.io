@@ -29,11 +29,9 @@ Research Interests
 - Spatial statistics
 - Weakly Supervised Learning
 - Spatiotemporal modeling
-- Latent variable modeling
 
 ### Applied Statistics
 
-- Spatial transcriptomics
 - Image data analysis
-- Computational pathology
+- AI for Science
 - Financial network analysis

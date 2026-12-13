@@ -27,6 +27,7 @@ redirect_from:
 | 2025/7/8-2025/7/10 | [第七届中国北区统计与优化研讨会](https://mp.weixin.qq.com/s/OrAAG0NWDAH9HEIerm34zQ) | SpatialGMM |
 | 2026/4/11 | [全国工业统计学教学研究会青年统计学家分会2026年年会](https://mp.weixin.qq.com/s/dHoc4LN7GlJsRw7j4mbRAQ) | GMM for MIL |
 | 2026/11/6-2026/11/8 | [第八届中国北区统计与优化研讨会](https://math.fzu.edu.cn/info/1044/10455.htm) | stGP |
+| 2026/12/9-2026/12/11 | [14th IASC-ARS & SoAI 2026 Joint Conference](https://iasc-ars2026.icdi.cmu.ac.th) | stGP |
 
 
 Online Talks
